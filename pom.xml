@@ -18,7 +18,7 @@
 		<redbox.common.http.version>1.0.0</redbox.common.http.version>
 		<redbox.common.transformation.version>1.0.0</redbox.common.transformation.version>
 		<bcprov.version>1.45</bcprov.version>
-		<bcpg.version>1.45</bcpg.version>
+		<bcpg.version>1.84</bcpg.version>
 		<!-- <pgp.version>1.0.0</pgp.version> -->
 		<hystrix.version>2.2.0</hystrix.version>
 
